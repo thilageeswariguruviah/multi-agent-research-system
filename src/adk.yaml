@@ -1,0 +1,4 @@
+apps:
+  research_system:
+    path: research_app.py
+    description: Multi-Agent AI Research System with Google Search and Code Execution
